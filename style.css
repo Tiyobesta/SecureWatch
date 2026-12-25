@@ -267,3 +267,16 @@ footer a {
         padding: 9px;
     }
 }
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+    color: white;
+}
