@@ -1,28 +1,269 @@
+
+:root {
+    --primary-color: #0b1930;
+    --secondary-color: #12365a;
+    --accent-color: #1684e8;
+    --teal-color: #20c9c3;
+    --orange-color: #ff994f;
+    --background-color: #f3f6fb;
+    --text-color: #29384b;
+    --white: #ffffff;
+    --border-color: #dce5ef;
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
     margin: 0;
     padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
 }
 
 header {
-    background-color: #172554;
-    color: white;
-    padding: 20px;
-    text-align: center;
+    background: linear-gradient(
+        120deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+    color: var(--white);
+    padding: 18px 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
 }
 
+header table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+header td {
+    padding: 10px;
+}
+
+header b {
+    font-size: 27px;
+    letter-spacing: 1px;
+    color: var(--white);
+}
+
+
+
 nav {
-    background-color: #1e3a8a;
-    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 nav a {
-    color: white;
+    color: #e2edf9;
     text-decoration: none;
-    margin: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 9px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--accent-color);
+    color: var(--white);
+}
+
+
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(15, 35, 60, 0.07);
 }
 
 h1 {
-    color: #172554;
+    color: var(--primary-color);
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: var(--secondary-color);
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+h3 {
+    color: var(--accent-color);
+}
+
+p {
+    font-size: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+
+main a {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+main a:hover {
+    color: var(--orange-color);
+    text-decoration: underline;
+}
+
+
+
+input[type="submit"] {
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+
+
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+main th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: left;
+}
+
+main th,
+main td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+main tr:nth-child(even) {
+    background-color: #f0f5fb;
+}
+
+main tr:hover {
+    background-color: #e5f1fc;
+}
+
+
+
+form {
+    margin-top: 25px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 6px 0 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    background-color: #f9fbfe;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid var(--accent-color);
+    background-color: var(--white);
+}
+
+
+
+footer {
+    background-color: var(--primary-color);
+    color: #dce8f5;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: var(--teal-color);
+    text-decoration: none;
+}
+
+
+
+@media screen and (max-width: 700px) {
+
+    header table,
+    header tr,
+    header td {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    main table {
+        font-size: 13px;
+    }
+
+    main th,
+    main td {
+        padding: 9px;
+    }
 }
